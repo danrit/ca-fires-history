@@ -14198,5 +14198,30 @@
     "IsActive": false,
     "CalFireIncident": true,
     "NotificationDesired": false
+  },
+  {
+    "Name": "Clayton",
+    "Final": false,
+    "Updated": "2026-12-01T07:36:34Z",
+    "Started": "2026-11-26T23:13:34Z",
+    "AdminUnit": "CAL FIRE Santa Clara Unit;San Jose Fire Department",
+    "AdminUnitUrl": null,
+    "County": "Santa Clara",
+    "Location": "11775 Clayton Rd, East San Jose CA",
+    "AcresBurned": 10.0,
+    "PercentContained": 100.0,
+    "ControlStatement": null,
+    "AgencyNames": "",
+    "Longitude": -121.47068,
+    "Latitude": 37.21228,
+    "Type": "Wildfire",
+    "UniqueId": "8883fb7e-5f08-491a-be52-e83ea93af880",
+    "Url": "https://www.fire.ca.gov/incidents/2026/11/26/clayton/",
+    "ExtinguishedDate": "",
+    "ExtinguishedDateOnly": "",
+    "StartedDateOnly": "2026-11-26",
+    "IsActive": true,
+    "CalFireIncident": false,
+    "NotificationDesired": false
   }
 ]
